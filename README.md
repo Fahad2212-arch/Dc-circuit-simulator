@@ -31,7 +31,6 @@ A browser-based DC circuit simulator built with plain HTML, CSS and JavaScript u
 
 ## Files
 - `index.html` – the simulator
-- `PROMPTS.md` – every prompt used and whether it worked
 
 ## Roadmap
 - [x] Setup and series circuit
