@@ -6,13 +6,13 @@ Dates are approximate; check them against the commit history.
 | # | Date | What I asked for | Worked? |
 |---|------|------------------|---------|
 | 1 | 28 Nov | First version: grid, parts, nodal analysis solver | Yes, after one fix |
-| 2 | 30 Nov | Make it look modern and attractive | Yes |
+| 2 | 30 Nov | Add movable wires and load save features | Yes |
 | 3 | 4 Dec | Make resistor and source values editable | Yes |
 | 4 | 5 Dec | Change colour and font | Yes, later replaced by #5 |
-| 5 | 6 Dec | Save another AI's version as `index.html` | Yes |
-| 6 | 6 Dec | Make it more professional | Yes, but preset gave wrong value (see #7) |
+| 5 | 6 Dec | Saved the other Ai html file to `index.html` | Yes |
+| 6 | 6 Dec | Make it more refined | Yes, but preset gave wrong value (see #7) |
 | 7 | 6 Dec | Fix the voltage divider preset | Yes |
-| 8 | 6 Dec | Add a button that saves results as PDF | ✏️ confirm |
+| 8 | 6 Dec | Add a current flow button that shows path of current  | ✏️ confirm |
 
 ---
 
