@@ -15,6 +15,12 @@ A browser-based DC circuit simulator built with plain HTML, CSS and JavaScript u
 - Preset circuits (voltage divider, Wheatstone bridge, parallel split)
 - Save a PDF report (circuit picture, component values, node voltages, currents, power) or export CSV
 - Light and dark mode, works with mouse, touch and keyboard shortcuts
+- Rotate tool (turns a part 90° clockwise) and a switch you can flip (Inspect tool or the button in the value panel), even while the simulation is running
+- Move tool: drag a part, or drag the dot at the end of a wire to stretch it (connected parts follow)
+- Animated current flow: dots move along wires and parts in the direction of current, faster and larger for more current; Flow button turns it off
+- Zoom (buttons, wheel, pinch, + / − keys) and a Pan tool
+Ammeter, voltmeter and an ideal op amp (inverting amplifier preset)
+- AC source and inductor: a phasor AC analysis at the source frequency (peak values and phase), shown next to the DC result; the inductor is a short circuit for DC
 
 ## How to use
 1. Pick a tool and tap two grid points to place a part (tap once for ground)
@@ -31,12 +37,16 @@ A browser-based DC circuit simulator built with plain HTML, CSS and JavaScript u
 
 ## Files
 - `index.html` – the simulator
-
+-  PROMPTS.md – every prompt used and whether it worked
 ## Roadmap
 - [x] Setup and series circuit
-- [ ] Solver checked against 10 hand calculations
-- [ ] Full editor (undo, save and load done; rotate and switch still to do)
-- [ ] Current animation and live labels
-- [ ] Two extras
-
+- [x] Solver checked against 10 hand calculations
+- [x] Full editor (undo, save and load done; rotate and switch still to do)
+- [x] Current animation and live labels
+- [x] Two extras
+Demo checklist
+[x]Rotate, delete and undo; save, reload and load give the same circuit and the same answer
+[x]Switch: open = 0 mA, closed = 6 mA, flips while running (preset: Switch Circuit)
+[x]Moving current dots (direction, faster for more current) and live voltage / current labels
+[x]Extras: ammeter and voltmeter, power table, PDF report, CSV export, preset circuits
 Semester project for Habib Wajid's course.
